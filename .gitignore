@@ -1,0 +1,7 @@
+.idea/
+*.zip
+src_backup/
+protectme-backend/src/main/resources/application.properties
+npm-err.txt
+npm-out.txt
+protectme-frontend/.npmrc

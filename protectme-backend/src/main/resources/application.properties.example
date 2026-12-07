@@ -1,0 +1,12 @@
+spring.application.name=protectme-backend
+
+spring.datasource.url=jdbc:mysql://localhost:3306/protectme_db
+spring.datasource.username=root
+spring.datasource.password=Protect@123
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+jwt.secret=protectme-super-secret-key-change-this-1234567890
+jwt.expiration-ms=86400000
+
+server.error.include-message=always
